@@ -71,7 +71,7 @@ Insert/paste all the necessary keys that you need as mentioned above. <br />
 ## Credits 
 Original source code from [drakantas](https://github.com/drakantas)
 
-## Frequently Asked Questions
+# Frequently Asked Questions
 - The profile pic goes back to my default image even though the Twitch user has a profile pic. Why?
   - It is most likely the OAuth token expired or is wrong. I suggest generating a new token.
 - I want the avatar pic to be smaller/bigger
@@ -81,7 +81,7 @@ Original source code from [drakantas](https://github.com/drakantas)
 - What's the point of `defaultAvatarUrl` if it isn't used?
   - I'm still trying to figure out how to make it use it if it uses Twitch default pic. Basically, W.I.P. But it will use the image that if for some reason the Twitch API just suddenly stops functioning (happened to me before).
 
-## Appearance changes
+# Appearance changes
 You can change these to make it to your appeal and satisfaction in the [CSS](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/style.css):
 
 - Font can be change in `body` where `font-family` is at.
