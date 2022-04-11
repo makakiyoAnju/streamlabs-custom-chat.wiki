@@ -83,10 +83,9 @@ Original source code from [drakantas](https://github.com/drakantas)
 
 # Appearance changes
 You can change these to make it to your appeal and satisfaction in the [CSS](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/style.css):
-
-- Font can be change in `body` where `font-family` is at.
+- Font can be change in `body` where `font-family` is at. If you want to add custom font, you will need to `@import`.
 - If you want the sub badges to appear change `display: none;` to `/* display: none; */` in `#log .message .author .badges .subscriber-icon`.
-- The Twitch profile pic size can be changed `height` in `img#pic`.
+- The Twitch profile pic size can be changed `height` in `img#pic`. Width will automatically adjust with the height.
 - This is the default look of the chatter's messages. `!important` is needed so keep it in.
 ```css
 .bubbleLeft {
