@@ -68,7 +68,7 @@ Insert/paste all the necessary keys that you need as mentioned above. <br />
 
 *These will be in the JS by the way.*
 
-## Credits 
+# Credits 
 Original source code from [drakantas](https://github.com/drakantas)
 
 # Frequently Asked Questions
