@@ -64,4 +64,5 @@ Insert/paste all the necessary keys that you need as mentioned above. <br />
 
 ---
 
-
+## Credits 
+Original source code from [drakantas](https://github.com/drakantas)
