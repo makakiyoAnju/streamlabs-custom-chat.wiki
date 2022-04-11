@@ -13,7 +13,7 @@ This uses Streamlabs' Chat Box widget with custom coding enabled. <br />
 
 ## Instructions & Setting up
 
-##### Getting your Client ID
+### Getting your Client ID
 Before you do anything, you want to make your own client application by going to https://dev.twitch.tv/ and logging with your Twitch account. This is important as you need to get a client ID from it once it has been created. <br />
 
 Once you are logged in, go to `Your Console` and click on the `Applications` tab. There will be a button "Register an Application". <br />
@@ -38,7 +38,7 @@ Here you will paste the codes in the HTML, CSS, and JS. You can get the codes fo
 
 ---
 
-##### Getting the OAuth token
+### Getting the OAuth token
 Go to the [Twitch OAuth Token Generator](https://twitchapps.com/tokengen/) to generate your token <br />
 
 Copy and paste your Client ID from your newly created application from Twitch Developer The `Scopes`, you'll need to input `channel:read:subscriptions` This will be used to get the subscriptions to check if the user is subscribed or not. <br />
@@ -47,7 +47,7 @@ Now click on `Connect` and it will give you a token. You will need this for your
 
 ---
 
-##### Editing & Inputting
+### Editing & Inputting
 The most important part in editting are the following: <br/> 
 ```js 
 const defaultAvatarUrl = '{Your default Avatar Url}';
