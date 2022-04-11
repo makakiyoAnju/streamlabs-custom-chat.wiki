@@ -1,1 +1,0 @@
-[FAQs](https://github.com/makakiyoAnju/streamlabs-custom-chat/wiki#fequently-asked-questions)
