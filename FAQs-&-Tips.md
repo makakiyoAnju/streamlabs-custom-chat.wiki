@@ -36,8 +36,9 @@ You can change these to make it to your appeal and satisfaction in the [CSS](htt
     background: rgba(179,202,253,1) !important;
   }
 ```
+<br/>
 
-Acceptable color values
+**Acceptable color values**
 > - Hexadecimal colors (ex. #RRGGBB)
 > - Hexadecimal colors with transparency (ex. #RRGGBBAA where AA is between 00 and FF)
 > - [rgb()](https://www.w3schools.com/cssref/func_rgb.asp) function
