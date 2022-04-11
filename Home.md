@@ -14,32 +14,32 @@ This uses Streamlabs' Chat Box widget with custom coding enabled. <br />
 ## Instructions & Setting up
 
 ### Getting your Client ID
-Before you do anything, you want to make your own client application by going to https://dev.twitch.tv/ and logging with your Twitch account. This is important as you need to get a client ID from it once it has been created. <br />
+1. Before you do anything, you want to make your own client application by going to https://dev.twitch.tv/ and logging with your Twitch account. This is important as you need to get a client ID from it once it has been created. <br />
 
-Once you are logged in, go to `Your Console` and click on the `Applications` tab. There will be a button "Register an Application". <br />
+1. Once you are logged in, go to `Your Console` and click on the `Applications` tab. There will be a button "Register an Application". <br />
 
-You can put whatever you want in the `Name` & the category can be anything as well. I would put "website integration". <br />
+1. You can put whatever you want in the `Name` & the category can be anything as well. I would put "website integration". <br />
 
-The most important input you need to do is the `OAuth Redirect URLs`. In the Redirect URLs, you want to put and then add: `https://twitchapps.com/tokengen/`. <br />
+1. The most important input you need to do is the `OAuth Redirect URLs`. In the Redirect URLs, you want to put and then add: `https://twitchapps.com/tokengen/`. <br />
 
-Once added, make sure you hit save. Now you want to copy your Client ID (or keep the site open until you get to the part needed for it). You'll need this for your OAuth token generator and JS.
+1. Once added, make sure you hit save. Now you want to copy your Client ID (or keep the site open until you get to the part needed for it). You'll need this for your OAuth token generator and JS.
 
 ### Setting up the Custom Chat
-Login to your [Streamlabs](https://streamlabs.com/) dashboard. <br />
+1. Login to your [Streamlabs](https://streamlabs.com/) dashboard. <br />
 
-Now go and click `All Widgets` in the left side navigation then **Chat Box** (or Streamlabs Desktop/SLOBS Chat Box widget). <br />
+1. Now go and click `All Widgets` in the left side navigation then **Chat Box** (or Streamlabs Desktop/SLOBS Chat Box widget). <br />
 ![leftnavipreview](https://user-images.githubusercontent.com/40627143/160467839-43a584fb-223f-4bc7-957d-8bba53456c28.png) <br />
 
-Find `Enable Custom HTML/CSS` and have it as `Enabled` selected. <br />
+1. Find `Enable Custom HTML/CSS` and have it as `Enabled` selected. <br />
 
-Here you will paste the codes in the HTML, CSS, and JS. You can get the codes for them here: [HTML](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/index.html), [CSS](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/style.css), [JS](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/functions.js) <br />
+1. Here you will paste the codes in the HTML, CSS, and JS. You can get the codes for them here: [HTML](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/index.html), [CSS](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/style.css), [JS](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/functions.js) <br />
 
 ### Getting the OAuth token
-Go to the [Twitch OAuth Token Generator](https://twitchapps.com/tokengen/) to generate your token <br />
+1. Go to the [Twitch OAuth Token Generator](https://twitchapps.com/tokengen/) to generate your token <br />
 
-Copy and paste your Client ID from your newly created application from Twitch Developer The `Scopes`, you'll need to input `channel:read:subscriptions` This will be used to get the subscriptions to check if the user is subscribed or not. <br />
+1. Copy and paste your Client ID from your newly created application from Twitch Developer The `Scopes`, you'll need to input `channel:read:subscriptions` This will be used to get the subscriptions to check if the user is subscribed or not. <br />
 
-Now click on `Connect` and it will give you a token. You will need this for your JS.
+1. Now click on `Connect` and it will give you a token. You will need this for your JS.
 
 ### Editing & Inputting
 The most important part in editting are the following: <br/> 
