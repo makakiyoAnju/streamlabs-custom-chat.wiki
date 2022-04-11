@@ -34,7 +34,7 @@ Now go and click `All Widgets` in the left side navigation then **Chat Box** (or
 
 Find `Enable Custom HTML/CSS` and have it as `Enabled` selected. <br />
 
-Here you will paste the codes in the HTML, CSS, and JS. You can get the codes for them here: [HTML](code/index.html), [CSS](code/style.css), [JS](code/functions.js) <br />
+Here you will paste the codes in the HTML, CSS, and JS. You can get the codes for them here: [HTML](./code/index.html), [CSS](./code/style.css), [JS](./code/functions.js) <br />
 
 ---
 
