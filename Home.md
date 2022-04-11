@@ -26,7 +26,7 @@ Once added, make sure you hit save. Now you want to copy your Client ID (or keep
 
 ---
 
-##### Setting up the Custom Chat
+### Setting up the Custom Chat
 Login to your [Streamlabs](https://streamlabs.com/) dashboard. <br />
 
 Now go and click `All Widgets` in the left side navigation then **Chat Box** (or Streamlabs Desktop/SLOBS Chat Box widget). <br />
