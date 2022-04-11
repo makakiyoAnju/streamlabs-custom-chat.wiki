@@ -1,7 +1,7 @@
 # Custom Streamlabs Chat
 This uses Streamlabs' Chat Box widget with custom coding enabled. <br />
 
-*You can also change the font size and color within the Streamlabs Chat box widget setting without messing with the codes.*
+*You can also change the font size within the Streamlabs Chat box widget setting without messing with the codes. Streamlabs chat font color will not change as it is independent on its own.*
 
 ##### Preview
 ![chatpreview](https://cdn.discordapp.com/attachments/920180817962090516/961130530689155122/preview-chatbubbleSMS.gif)
@@ -69,8 +69,10 @@ Original source code from [drakantas](https://github.com/drakantas)
 - The profile pic goes back to my default image even though the Twitch user has a profile pic. Why?
   - It is most likely the OAuth token expired or is wrong. I suggest generating a new token.
 - I want the avatar pic to be smaller/bigger
-  -  Just edit the values in the HTML where is says `height` of `img#pic` in the `CSS`. The `width` will just automatically adjust when the `height` is changed.
+  - Just edit the values in the HTML where is says `height` of `img#pic` in the `CSS`. The `width` will just automatically adjust when the `height` is changed.
+- I want to change the font color and background.
+  - You will have to look into `.bubbleLeft` and `.bubbleRight` where it has `color` and `background` in the `CSS`.
 - I want to see how it looks without spamming my chat. How?
-  -  Just add `?simulate=1` at the end of your widget URL (won't work with the built-in Chat box widget in Streamlabs Desktop). Sadly you won't be able to see how it looks with long chat messages.
+  - Just add `?simulate=1` at the end of your widget URL (won't work with the built-in Chat box widget in Streamlabs Desktop). Sadly you won't be able to see how it looks with long chat messages.
 - What's the point of `defaultAvatarUrl` if it isn't used?
   - I'm still trying to figure out how to make it use it if it uses Twitch default pic. Basically, W.I.P. But it will use the image that if for some reason the Twitch API just suddenly stops functioning (happened to me before).
