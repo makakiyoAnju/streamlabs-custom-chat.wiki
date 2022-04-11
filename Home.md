@@ -25,7 +25,7 @@
 
 2. Copy and paste your Client ID from your newly created application from Twitch Developer The `Scopes`, you'll need to input `channel:read:subscriptions` This will be used to get the subscriptions to check if the user is subscribed or not. <br />
 
-3. Now click on `Connect` and it will give you a token. You will need this for your JS.
+3. Now click on "Connect" and it will give you a token. You will need this for your JS.
 
 ## Editing & Inputting
 The most important part in editting are the following: <br/> 
