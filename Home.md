@@ -62,7 +62,5 @@ Insert/paste all the necessary keys that you need as mentioned above. <br />
 - `{Your Client ID here}` is the ID from the application you made at Twitch Developer.
 - `{Your OAuth token here}` is the generated token from [Twitch OAuth Token Generator](https://twitchapps.com/tokengen/).
 
----
-
 ## Credits 
 Original source code from [drakantas](https://github.com/drakantas)
