@@ -11,7 +11,7 @@ This uses Streamlabs' Chat Box widget with custom coding enabled. <br />
 - Changes some aspect if user is subscribed
 - Functions & looks like iMessage/Android SMSing
 
-## Instructions
+## Instructions & Setting up
 
 ##### Getting your Client ID
 Before you do anything, you want to make your own client application by going to https://dev.twitch.tv/ and logging with your Twitch account. This is important as you need to get a client ID from it once it has been created. <br />
@@ -59,6 +59,8 @@ Insert/paste all the necessary keys that you need as mentioned above. <br />
 - `{Your UserID\BoardcasterID}` is just your Twitch user ID. You can get your ID from [Twitch Channel ID Converter](https://www.streamweasels.com/tools/convert-twitch-username-to-user-id/) & and enter your Twitch name.
 - `{Your Client ID here}` is the ID from the application you made at Twitch Developer.
 - `{Your OAuth token here}` is the generated token from [Twitch OAuth Token Generator](https://twitchapps.com/tokengen/).
+
+*These will be in the JS by the way.*
 
 ## Credits 
 Original source code from [drakantas](https://github.com/drakantas)
