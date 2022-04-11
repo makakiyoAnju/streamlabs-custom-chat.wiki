@@ -34,7 +34,7 @@ Now go and click `All Widgets` in the left side navigation then **Chat Box** (or
 
 Find `Enable Custom HTML/CSS` and have it as `Enabled` selected. <br />
 
-Here you will paste the codes in the HTML, CSS, and JS. You can get the codes for them here: [HTML](https://github.com/makakiyoAnju/streamlabs-custom-chat/code/index.html), [CSS](https://github.com/makakiyoAnju/streamlabs-custom-chat/code/style.css), [JS](https://github.com/makakiyoAnju/streamlabs-custom-chat/code/functions.js) <br />
+Here you will paste the codes in the HTML, CSS, and JS. You can get the codes for them here: [HTML](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/index.html), [CSS](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/style.css), [JS](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/functions.js) <br />
 
 ---
 
