@@ -70,6 +70,8 @@ Original source code from [drakantas](https://github.com/drakantas)
   - It is most likely the OAuth token expired or is wrong. I suggest generating a new token.
 - I want the avatar pic to be smaller/bigger
   - Just edit the values in the HTML where is says `height` of `img#pic` in the `CSS`. The `width` will just automatically adjust when the `height` is changed.
+- Can I change the font style?
+  - If you know how to do it, you are welcome to. It will be the `font-family` of the `body` in the [CSS](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/style.css)
 - I want to change the font color and background of the chatter's messages.
   - You will have to look into `.bubbleLeft` and `.bubbleRight` where it has `color` and `background` in the [CSS](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/style.css). You can also use HEX colors instead of RGB/RGBA.
 - I want to see how it looks without spamming my chat. How?
