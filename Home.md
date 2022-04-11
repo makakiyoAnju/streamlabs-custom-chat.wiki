@@ -1,6 +1,6 @@
 # Instructions
 ## Getting your Client ID
-1. Before you do anything, you want to make your own client application by going to https://dev.twitch.tv/ and logging with your Twitch account. This is important as you need to get a client ID from it once it has been created. <br />
+1. Before you do anything, you want to make your own client application by going to [Twitch Developers](https://dev.twitch.tv/) and logging with your Twitch account. This is important as you need to get a client ID from it once it has been created. <br />
 
 2. Once you are logged in, go to `Your Console` and click on the `Applications` tab. There will be a button "Register an Application". <br />
 
