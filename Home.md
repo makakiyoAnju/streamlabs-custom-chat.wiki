@@ -47,7 +47,7 @@ Now click on `Connect` and it will give you a token. You will need this for your
 
 ---
 
-##### Editing & Inputting into Codes
+##### Editing & Inputting
 The most important part in editting are the following: <br/> 
 ```js 
 const boardId = '{Your UserID\BoardcasterID}';
