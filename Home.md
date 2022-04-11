@@ -24,8 +24,6 @@ The most important input you need to do is the `OAuth Redirect URLs`. In the Red
 
 Once added, make sure you hit save. Now you want to copy your Client ID (or keep the site open until you get to the part needed for it). You'll need this for your OAuth token generator and JS.
 
----
-
 ### Setting up the Custom Chat
 Login to your [Streamlabs](https://streamlabs.com/) dashboard. <br />
 
@@ -36,16 +34,12 @@ Find `Enable Custom HTML/CSS` and have it as `Enabled` selected. <br />
 
 Here you will paste the codes in the HTML, CSS, and JS. You can get the codes for them here: [HTML](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/index.html), [CSS](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/style.css), [JS](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/functions.js) <br />
 
----
-
 ### Getting the OAuth token
 Go to the [Twitch OAuth Token Generator](https://twitchapps.com/tokengen/) to generate your token <br />
 
 Copy and paste your Client ID from your newly created application from Twitch Developer The `Scopes`, you'll need to input `channel:read:subscriptions` This will be used to get the subscriptions to check if the user is subscribed or not. <br />
 
 Now click on `Connect` and it will give you a token. You will need this for your JS.
-
----
 
 ### Editing & Inputting
 The most important part in editting are the following: <br/> 
