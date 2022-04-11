@@ -3,10 +3,10 @@ This uses Streamlabs' Chat Box widget with custom coding enabled. <br />
 
 *You can also change the font size within the Streamlabs Chat box widget setting without messing with the codes. Streamlabs chat font color will not change as it is independent on its own.*
 
-##### Preview
+### Preview
 ![chatpreview](https://cdn.discordapp.com/attachments/920180817962090516/961130530689155122/preview-chatbubbleSMS.gif)
 
-##### Features
+### Features
 - Twitch profile pic
 - Changes some aspect if user is subscribed
 - Functions & looks like iMessage/Android SMSing
