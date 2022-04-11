@@ -73,6 +73,3 @@ Insert/paste all the necessary keys that you need as mentioned above. <br />
   -  Just add `?simulate=1` at the end of your widget URL (won't work with the built-in Chat box widget in Streamlabs Desktop). Sadly you won't be able to see how it looks with long chat messages.
 - What's the point of `defaultAvatarUrl` if it isn't used?
   - I'm still trying to figure out how to make it use it if it uses Twitch default pic. Basically, W.I.P. But it will use the image that if for some reason the Twitch API just suddenly stops functioning (happened to me before).
-
-## Credits 
-Original source code from [drakantas](https://github.com/drakantas)
