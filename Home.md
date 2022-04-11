@@ -71,7 +71,7 @@ Original source code from [drakantas](https://github.com/drakantas)
 - I want the avatar pic to be smaller/bigger
   - Just edit the values in the HTML where is says `height` of `img#pic` in the `CSS`. The `width` will just automatically adjust when the `height` is changed.
 - I want to change the font color and background.
-  - You will have to look into `.bubbleLeft` and `.bubbleRight` where it has `color` and `background` in the `CSS`.
+  - You will have to look into `.bubbleLeft` and `.bubbleRight` where it has `color` and `background` in the [CSS](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/style.css). You can also use HEX colors instead of RGB/RGBA.
 - I want to see how it looks without spamming my chat. How?
   - Just add `?simulate=1` at the end of your widget URL (won't work with the built-in Chat box widget in Streamlabs Desktop). Sadly you won't be able to see how it looks with long chat messages.
 - What's the point of `defaultAvatarUrl` if it isn't used?
