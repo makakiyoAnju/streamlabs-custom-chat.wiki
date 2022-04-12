@@ -48,10 +48,6 @@ Insert/paste all the necessary keys that you need as mentioned above. <br />
 
 *These will be in the JS by the way.*
 
-# Credits 
-- Original source code from [drakantas](https://github.com/drakantas)
-- Modified codes & themed by me
-
 # Frequently Asked Questions
 - The profile pic goes back to my default image even though the Twitch user has a profile pic. Why?
   1. OAuth token expired or is wrong. Do steps in [Getting the OAuth Token](#getting-the-oauth-token) again if needed.
