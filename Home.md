@@ -54,4 +54,4 @@ Insert/paste all the necessary keys that you need as mentioned above. <br />
 - What's the point of `defaultAvatarUrl` if it isn't used?
   - I'm still trying to figure out how to make it use it if it uses Twitch default pic. Basically, W.I.P. But it will use the image that if for some reason the Twitch or Streamlabs API just suddenly stops functioning (happened to me before).
 
-Font can be change in `body` where `font-family` is at. If you want to add custom font, you will need to `@import`. Still trying to find a way to make custom font works instead with Custom Fields.
+Font can be change in `body` where `font-family` is at. If you want to add custom font, you will need to `@import`. Still trying to find a way to make custom font works instead of using default [Google Fonts](https://fonts.google.com/).
