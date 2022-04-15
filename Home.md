@@ -62,7 +62,6 @@ Insert/paste all the necessary keys that you need as mentioned above. <br />
 # Appearance changes
 You can change these to make it to your appeal and satisfaction in the [CSS](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/style.css):
 - Font can be change in `body` where `font-family` is at. If you want to add custom font, you will need to `@import`.
-- If you want the sub badges to appear, change `display: none;` to `/* display: none; */` in `#log .message .author .badges .subscriber-icon` class. Then `/* */` is to start and end the comment.
 - The Twitch profile pic size can be changed `height` in `img#pic`. Width will automatically adjust with the height. You can also use something like `2.25em` for the height to change with the font size whenever changed in the chat widget font setting (2.25em means 2.25 times the size of the current font which will be base off from `body`)
 - This is the default look of the chatter's messages. `!important` is needed so keep it in.
 ```css
