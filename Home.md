@@ -21,7 +21,7 @@
 4. You will also need to add the `Custom Fields`. Do this by clicking on `Add Custom Fields`.
 
 5. Here you will paste the codes in the HTML, CSS, JS, and Custom Fields. You can get the codes for them here: [HTML](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/index.html), [CSS](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/style.css), [JS](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/functions.js). <br />
-For `Custom Fields`, you will click on `Edit Custom Fields` and paste everything from [Custom Fields](code/fields.json) source codes. <br />
+For `Custom Fields`, you will click on `Edit Custom Fields` and paste everything from [Custom Fields](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/fields.json) source codes. <br />
 
 ## Getting the OAuth token
 1. Go to the [Twitch OAuth Token Generator](https://twitchapps.com/tokengen/) to generate your token <br />
