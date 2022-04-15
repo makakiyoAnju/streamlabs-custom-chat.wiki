@@ -18,7 +18,10 @@
 
 3. Find `Enable Custom HTML/CSS` and have it as `Enabled` selected. <br />
 
-4. Here you will paste the codes in the HTML, CSS, and JS. You can get the codes for them here: [HTML](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/index.html), [CSS](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/style.css), [JS](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/functions.js) <br />
+4. You will also need to add the `Custom Fields`. Do this by clicking on `Add Custom Fields`.
+
+5. Here you will paste the codes in the HTML, CSS, JS, and Custom Fields. You can get the codes for them here: [HTML](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/index.html), [CSS](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/style.css), [JS](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/functions.js). <br />
+For `Custom Fields`, you will click on `Edit Custom Fields` and paste everything from [Custom Fields](code/fields.json) source codes. <br />
 
 ## Getting the OAuth token
 1. Go to the [Twitch OAuth Token Generator](https://twitchapps.com/tokengen/) to generate your token <br />
@@ -30,18 +33,12 @@
 ## Editing & Inputting
 The most important part in editting are the following: <br/> 
 ```js 
-const defaultAvatarUrl = '{Your default Avatar Url}';
 const boardId = '{Your UserID\BoardcasterID}';
 const clientId = '{Your Client ID here}';
 var accessToken = '{Your OAuth token here}';
 ```
 
-```html
-<img id="pic" class="message-{from}-avatar" src="{Your default Avatar Url}" alt="">
-```
-
 Insert/paste all the necessary keys that you need as mentioned above. <br />
-- `{Your default Avatar Url}` is your default URL image that you want (It only shows if Twitch API or Streamlabs is down)
 - `{Your UserID\BoardcasterID}` is just your Twitch user ID. Get it from [Twitch Channel ID Converter](https://www.streamweasels.com/tools/convert-twitch-username-to-user-id/)
 - `{Your Client ID here}` is the ID from the application you made at Twitch Developer
 - `{Your OAuth token here}` is the generated token from [Twitch OAuth Token Generator](https://twitchapps.com/tokengen/)
@@ -52,47 +49,9 @@ Insert/paste all the necessary keys that you need as mentioned above. <br />
 - The profile pic goes back to my default image even though the Twitch user has a profile pic. Why?
   1. OAuth token expired or is wrong. Do steps in [Getting the OAuth Token](#getting-the-oauth-token) again if needed.
   2. Twitch or Streamlabs API is down.
-- I want the avatar pic to be smaller/bigger
-  - Check below at [Appearance changes](#appearance-changes) for more info.
 - I want to see how it looks without spamming my chat.
   - Just add `?simulate=1` at the end of your widget URL (won't work with the built-in Chat box widget in Streamlabs Desktop). Sadly you won't be able to see how it looks with long chat messages.
 - What's the point of `defaultAvatarUrl` if it isn't used?
-  - I'm still trying to figure out how to make it use it if it uses Twitch default pic. Basically, W.I.P. But it will use the image that if for some reason the Twitch API just suddenly stops functioning (happened to me before).
+  - I'm still trying to figure out how to make it use it if it uses Twitch default pic. Basically, W.I.P. But it will use the image that if for some reason the Twitch or Streamlabs API just suddenly stops functioning (happened to me before).
 
-# Appearance changes
-You can change these to make it to your appeal and satisfaction in the [CSS](https://github.com/makakiyoAnju/streamlabs-custom-chat/tree/main/code/style.css):
-- Font can be change in `body` where `font-family` is at. If you want to add custom font, you will need to `@import`.
-- The Twitch profile pic size can be changed `height` in `img#pic`. Width will automatically adjust with the height. You can also use something like `2.25em` for the height to change with the font size whenever changed in the chat widget font setting (2.25em means 2.25 times the size of the current font which will be base off from `body`)
-- This is the default look of the chatter's messages. `!important` is needed so keep it in.
-```css
-.bubbleLeft {
-    background: rgba(255, 255, 255, 1);
-    color: rgba(91,91,91,1) !important;
-}
-```
-- This is where you can change the tier sub look of each one. Just be sure to keep `!important` as it is needed.
-```css
-.tier1, .tier2, .tier3 {
-  color: rgba(255,255,255,1) !important;
-}
-  .tier1 {
-    background: rgba(200,172,255,1) !important;
-  }
-  .tier2 {
-    background: rgba(255,195,243,1) !important;
-  }
-  .tier3 {
-    background: rgba(179,202,253,1) !important;
-  }
-```
-<br/>
-
-**Acceptable color values**
-> - Hexadecimal colors (ex. #RRGGBB)
-> - Hexadecimal colors with transparency (ex. #RRGGBBAA where AA is between 00 and FF)
-> - [rgb()](https://www.w3schools.com/cssref/func_rgb.asp) function
-> - [rgba()](https://www.w3schools.com/cssref/func_rgba.asp) function
-> - [hsl()](https://www.w3schools.com/cssref/func_hsl.asp) function
-> - [hsla()](https://www.w3schools.com/cssref/func_hsla.asp) function
-> - Predefined/Cross-browser color names (ex. red)
-> - With the `currentcolor` keyword (ex. red)
+Font can be change in `body` where `font-family` is at. If you want to add custom font, you will need to `@import`. Still trying to find a way to make custom font works instead with Custom Fields.
