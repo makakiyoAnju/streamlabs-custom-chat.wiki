@@ -49,8 +49,7 @@ Insert/paste all the necessary keys that you need as mentioned above. <br />
 - The profile pic goes back to my default image even though the Twitch user has a profile pic. Why?
   1. OAuth token expired or is wrong. Do steps in [Getting the OAuth Token](#getting-the-oauth-token) again if needed.
   2. Twitch or Streamlabs API is down.
-  3. Your internet/browser source is having DNS problems.
 - I want to see how it looks without spamming my chat.
   - Just add `?simulate=1` at the end of your widget URL (won't work with the built-in Chat box widget in Streamlabs Desktop). Sadly you won't be able to see how it looks with long chat messages.
 - What's the point of `defaultAvatarUrl` if it isn't used?
-  - I'm still trying to figure out how to make it use it if it uses Twitch default pic. Basically, W.I.P. But it will use the image that if for some reason the Twitch or Streamlabs API just suddenly stops functioning (happened to me before).
+  - I'm still trying to figure out how to make it use it if it uses Twitch default pic. Basically, W.I.P. But it will use the image that if for some reason the Twitch/Streamlabs API just suddenly stops functioning or your internet/browser source is having DNS problems (happened to me before).
