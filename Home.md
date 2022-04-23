@@ -51,7 +51,7 @@ Insert/paste all the necessary keys that you need as mentioned above. <br />
 
 # Frequently Asked Questions
 - Font preview not showing whenever I change the font.
-  - I tried to make it update as the selection changes, but it will only show once you **"Save Settings"**
+  - I tried to make it update as the selection changes, but it will only show once you **"Save Settings"**. Also make sure that `Font Selection` is set to "Font Picker" as it will use the `Font Family` option.
 - The profile pic goes back to my default image even though the Twitch user has a profile pic. Why?
   1. OAuth token expired or is wrong. Do steps in [Getting the OAuth Token](#getting-the-oauth-token) again if needed.
   2. Twitch or Streamlabs API is down.
