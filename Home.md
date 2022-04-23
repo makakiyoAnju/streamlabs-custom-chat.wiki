@@ -43,7 +43,7 @@ Insert/paste all the necessary keys that you need as mentioned above. <br />
 - `{Your Client ID here}` is the ID from the application you made at Twitch Developer
 - `{Your OAuth token here}` is the generated token from [Twitch OAuth Token Generator](https://twitchapps.com/tokengen/)
 
-*These will be in the JS by the way.*
+*Be sure not to show your Client ID and Token publicly. And these variables will be in the JS by the way.*
 
 # Frequently Asked Questions
 - Font preview not showing whenever I change the font.
